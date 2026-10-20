@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <NoWarn>SYSLIB0014</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../unity-telemetry-sdk/Runtime/TelemetryOptions.cs" Link="TelemetryOptions.cs" />
+    <Compile Include="../unity-telemetry-sdk/Runtime/TelemetryRecord.cs" Link="TelemetryRecord.cs" />
+    <Compile Include="../unity-telemetry-sdk/Runtime/TelemetryClient.cs" Link="TelemetryClient.cs" />
+  </ItemGroup>
+</Project>
